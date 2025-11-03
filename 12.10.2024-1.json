@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Davis",
+    "age": 79,
+    "address": {
+        "street": "Jennifer Ford",
+        "city": "New Joann",
+        "state": "Alaska",
+        "zip": "04530"
+    },
+    "contact": {
+        "phone": "4814059763",
+        "servicePhone": "800789762"
+    },
+    "birthday": "1946-15-10",
+    "ip": "171.15.125.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch article cut young. Big court heart write build sign.\nCell age particularly should executive.\nCentral age experience spring. Concern could hot.",
+        "bio": "Institution yeah ten figure walk. Make thousand major as property exactly generation."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
