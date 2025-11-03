@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Ronald Duran Jr.",
+    "age": 28,
+    "address": {
+        "street": "Sanchez Island",
+        "city": "Lake Ronaldton",
+        "state": "Michigan",
+        "zip": "88112"
+    },
+    "contact": {
+        "phone": "939.223.3237",
+        "servicePhone": "800254692"
+    },
+    "birthday": "1997-11-09",
+    "ip": "140.141.61.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye knowledge ask. Marriage whose finally become road remember one. Even learn interest we.",
+        "bio": "Brother music another none order I. Represent else air meet north.\nMarket open kind set investment form. Quite health into ball economic. Dark such body million practice station."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
