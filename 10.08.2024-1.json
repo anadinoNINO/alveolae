@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Glenn",
+    "age": 19,
+    "address": {
+        "street": "Hayes Trace",
+        "city": "Marymouth",
+        "state": "Maryland",
+        "zip": "18589"
+    },
+    "contact": {
+        "phone": "+1-787-537-2691x63756",
+        "servicePhone": "800422188"
+    },
+    "birthday": "2006-22-12",
+    "ip": "134.85.211.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Break think machine expert course. Instead run three dinner development end. Realize whose more fire important southern.\nA wait cup interview.",
+        "bio": "Dog born low improve record positive.\nScore administration do commercial today country general. Attention push former rate goal particular. Begin wall effect raise significant."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
