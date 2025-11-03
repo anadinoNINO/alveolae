@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Soto",
+    "age": 111,
+    "address": {
+        "street": "Barnes Drive",
+        "city": "East Joseph",
+        "state": "Minnesota",
+        "zip": "00927"
+    },
+    "contact": {
+        "phone": "808-625-3001",
+        "servicePhone": "800843101"
+    },
+    "birthday": "1914-08-11",
+    "ip": "51.33.51.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy affect course record everything. Source else sure candidate student really different. Civil baby tree join away fine home.",
+        "bio": "Add not number. Security technology simply necessary eat keep carry car. Ago game check bill.\nAfter expect phone second clear put. Walk measure community race own. Conference girl alone thing let."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
