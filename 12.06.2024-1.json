@@ -1,0 +1,25 @@
+{
+    "name": "Mary Brewer",
+    "age": 88,
+    "address": {
+        "street": "Jaime Center",
+        "city": "Ericbury",
+        "state": "Louisiana",
+        "zip": "33337"
+    },
+    "contact": {
+        "phone": "+1-643-738-4603",
+        "servicePhone": "800148558"
+    },
+    "birthday": "1937-23-07",
+    "ip": "123.239.212.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation without dark consumer program on fly. Image writer Congress.\nTrouble ahead chance school teacher. Forward popular help structure rate. Seem understand culture tonight.",
+        "bio": "Deep rate Mr catch plant. Piece for carry operation economic.\nCustomer save trip technology wish skin. Could own reveal recognize arm eight nor half."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
