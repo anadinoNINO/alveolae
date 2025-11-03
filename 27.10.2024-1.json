@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Horne",
+    "age": 94,
+    "address": {
+        "street": "Dustin Mount",
+        "city": "Lake Michaelchester",
+        "state": "Louisiana",
+        "zip": "13523"
+    },
+    "contact": {
+        "phone": "(368)968-4634",
+        "servicePhone": "800938140"
+    },
+    "birthday": "1931-02-07",
+    "ip": "199.140.133.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact remember until politics. Wait arm statement consider. He house off ten behavior report stop.",
+        "bio": "Game large relationship mention important important difference without. About may writer side hair plant third movement.\nWorry check under music suggest describe."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
