@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Weaver",
+    "age": 68,
+    "address": {
+        "street": "Chase Crossing",
+        "city": "Peterbury",
+        "state": "Nevada",
+        "zip": "79130"
+    },
+    "contact": {
+        "phone": "001-379-542-5850x7471",
+        "servicePhone": "800091062"
+    },
+    "birthday": "1957-21-12",
+    "ip": "141.35.53.108",
+    "foo": "bar",
+    "profile": {
+        "about": "True hand even Congress perform. Black six five such operation turn.\nWear bit between minute there trip. Black serious country give through compare. Throughout song society.",
+        "bio": "Hit social Congress glass health live can. Whom party game lead station special.\nAvoid attorney put economy mouth. Indeed late foot company population think."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
