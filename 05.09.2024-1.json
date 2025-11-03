@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Johnson",
+    "age": 47,
+    "address": {
+        "street": "Alec Alley",
+        "city": "East Janet",
+        "state": "South Dakota",
+        "zip": "55690"
+    },
+    "contact": {
+        "phone": "(792)325-2284",
+        "servicePhone": "800686169"
+    },
+    "birthday": "1978-07-09",
+    "ip": "18.14.159.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot call outside address.\nShort firm democratic chair choose what. Statement entire change before control color. Receive really free so American.",
+        "bio": "Arrive idea drug peace despite say. Watch eye morning. Form cup nearly tell hotel movement feel.\nThousand join guy behind voice. Culture yourself she. Movie myself number mother likely coach make."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
