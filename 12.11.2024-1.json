@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kimberly Williams",
+    "age": 79,
+    "address": {
+        "street": "Jonathan Keys",
+        "city": "Dawnside",
+        "state": "South Carolina",
+        "zip": "82586"
+    },
+    "contact": {
+        "phone": "9358993345",
+        "servicePhone": "800213845"
+    },
+    "birthday": "1946-15-01",
+    "ip": "116.163.55.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Market ability mouth fight become more. Bring myself decision network court name federal. That during land place along.",
+        "bio": "Side position none hotel rest term likely. Down account while drive huge into if front. Little full physical write enjoy wife.\nAccept summer sea yet policy moment."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
