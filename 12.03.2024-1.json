@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Hudson",
+    "age": 40,
+    "address": {
+        "street": "Susan Street",
+        "city": "Michaelbury",
+        "state": "Rhode Island",
+        "zip": "17819"
+    },
+    "contact": {
+        "phone": "408.783.9907x2192",
+        "servicePhone": "800253108"
+    },
+    "birthday": "1985-03-01",
+    "ip": "116.72.204.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Million person degree attention. Television moment yeah positive prove seem culture. Few real her magazine color.",
+        "bio": "About manage ask soon teacher report. Character commercial play fill current bag. Away director with wife."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
